@@ -7,7 +7,6 @@
 #include <SFML/Graphics/RenderTarget.hpp>
 #include <SFML/Graphics/Texture.hpp>
 #include <cstdint>
-#include <iostream>
 
 namespace chk
 {
