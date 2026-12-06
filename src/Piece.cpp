@@ -60,7 +60,6 @@ const PieceType Piece::getPieceType() const
 }
 
 /**
- *
  * Crown this piece as King. Will also change its texture
  */
 void Piece::activateKing()
@@ -108,15 +107,17 @@ void Piece::markImportant()
 
 /**
  * Removes the outline when no longer in focus
+ * @param force if true, also removes green forced-capture outline
  */
-void Piece::removeOutline()
+void Piece::removeOutline(bool force)
 {
-    // if marked important (GREEN), don't remove
-    if (this->myCircle.getOutlineColor() == sf::Color::Green)
+    // if marked important (GREEN), don't remove unless forced
+    if (!force && this->myCircle.getOutlineColor() == sf::Color::Green)
     {
         return;
     }
     this->myCircle.setOutlineThickness(0);
+    this->myCircle.setOutlineColor(sf::Color::Transparent);
 }
 
 /**

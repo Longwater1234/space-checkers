@@ -50,6 +50,17 @@ void Player::showMyHunters(const std::unordered_set<int> &hunterPieces) const
 }
 
 /**
+ * Remove forced-capture green outline from all pieces owned by this player
+ */
+void Player::clearHunters() const
+{
+    for (const auto &[id, piece] : this->basket)
+    {
+        piece->removeOutline(true);
+    }
+}
+
+/**
  * Remove all pieces from this player's ownership
  */
 void Player::clearBasket()

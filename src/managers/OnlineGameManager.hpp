@@ -365,6 +365,7 @@ inline void OnlineGameManager::handleCapturePiece(const chk::PlayerPtr &hunter, 
     if (this->getForcedMoves().empty())
     {
         // NO MORE JUMPS AVAILABLE. SWITCH TURNS to opponent
+        hunter->clearHunters();
         chk::GameManager::identifyTargets(prey);
         this->isMyTurn = !this->isMyTurn;
         this->updateMessage(fmt::format("It's {}'s turn", prey->getName()), true);

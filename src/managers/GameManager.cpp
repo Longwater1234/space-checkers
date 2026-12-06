@@ -249,6 +249,7 @@ void GameManager::handleCapturePiece(const chk::PlayerPtr &hunter, const chk::Pl
     if (this->forcedMoves.empty())
     {
         // NO MORE JUMPS AVAILABLE. SWITCH TURNS to opponent
+        hunter->clearHunters();
         this->identifyTargets(prey);
         this->playerRedTurn = !this->playerRedTurn;
     }
