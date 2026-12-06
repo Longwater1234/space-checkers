@@ -21,7 +21,7 @@ struct BoardTheme
 
 // 4 Board Themes:
 // 1. Deep Space (Default Sci-Fi)
-// 2. Cyberpunk
+// 2. Barbie
 // 3. Greenland (Chess.com default)
 // 4. Classic Wood (Original)
 inline const std::array BOARD_THEMES = {
@@ -33,10 +33,10 @@ inline const std::array BOARD_THEMES = {
         sf::Color{255, 255, 255, 120}        // white numbers
     },
     chk::BoardTheme{
-        "Cyberpunk", sf::Color{20, 22, 28}, // dark charcoal
-        sf::Color{45, 52, 68},              // grey blue
-        sf::Color{255, 42, 109},            // Hot pink
-        sf::Color{255, 255, 255, 150}       // White numbers
+        "Barbie", sf::Color{140, 52, 115},   // Deep cool berry/orchid (distinct from red & black pieces)
+        sf::Color{255, 214, 235},            // Soft pastel Barbie pink
+        sf::Color{0, 191, 255},              // Malibu sky blue
+        sf::Color{255, 255, 255, 150}        // White numbers
     },
     chk::BoardTheme{
         "Greenland", sf::Color{118, 150, 86}, // Forest green
