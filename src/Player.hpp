@@ -24,6 +24,7 @@ class Player final
     void losePiece(const int targetId);
     [[nodiscard]] const std::unordered_map<int, chk::PiecePtr> &getOwnPieces() const;
     void showMyHunters(const std::unordered_set<int> &hunterPieces) const;
+    void clearHunters() const;
     void clearBasket();
     [[nodiscard]] size_t getPieceCount() const;
     [[nodiscard]] const std::string &getName() const;

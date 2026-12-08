@@ -7,7 +7,6 @@
 #include <SFML/Graphics/RenderTarget.hpp>
 #include <SFML/Graphics/Texture.hpp>
 #include <cstdint>
-#include <iostream>
 
 namespace chk
 {
@@ -40,7 +39,7 @@ class Piece final : public sf::Drawable, public sf::Transformable
     bool moveCapture(const sf::Vector2f &destPos);
     void addOutline();
     void markImportant();
-    void removeOutline();
+    void removeOutline(bool force = false);
     int32_t getId() const;
     void updateAnimation(float deltaTime);
     bool operator==(const Piece &other) const;
